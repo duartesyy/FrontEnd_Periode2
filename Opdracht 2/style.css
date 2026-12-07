@@ -1,0 +1,25 @@
+.achtergrond-licht {
+    background-color: #eee;
+    padding: 20px;
+}
+
+.achtergrond-donker {
+    background-color: #aaa;
+    padding: 20px;
+}
+
+.achtergrond-wit {
+    background-color: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease;
+}
+
+.achtergrond-wit:hover {
+    transform: translateY(-2px);
+}
+
+h2, h3 {
+    font-family: monospace;
+}

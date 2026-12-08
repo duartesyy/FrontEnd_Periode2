@@ -1,0 +1,72 @@
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url("bg-image.jpeg");
+    background-position: center center;
+    background-size: cover;
+}
+
+.hero-card {
+    padding: 1em;
+    color: black;
+    background-color: rgb(239, 23, 8, 0.5);
+    width: 400px;
+    padding: 32px 40px;
+    text-align: right;
+    font-weight: bold;
+}
+
+.hero-card button {
+    background-color: black;
+    border-color: black;
+    color: #ef1708;
+}
+
+.hero-card button:hover {
+    background-color: #5a0f0a;
+    border-color: black;
+}
+
+.navbar {
+    background-color: #000000;
+    position: sticky;
+}
+
+.navbar .nav-link {
+    color: #ef1708;
+    margin-right: 15px;
+}
+
+.navbar u {
+    color: #ef1708;
+
+}
+
+.navbar .nav-link:hover {
+    color: white;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: black;
+}
+
+.about-anime {
+  max-width: 1000px;
+  margin: 60px auto;
+  text-align: left;
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+}
+
+.about-anime h2 {
+  color: #e62e2e;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.about-anime p {
+  color: #e0e0e0;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
